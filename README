@@ -1,0 +1,19 @@
+# ⏳ Temporizador Web
+
+Aplicación que permite contar hacia atrás desde un tiempo ingresado.
+
+## 🚀 Tecnologías utilizadas
+- HTML5
+- CSS3 (Bootstrap 5)
+- JavaScript (DOM & BOM)
+
+## 📌 Funcionalidades
+- Ingresar un tiempo inicial.
+- **Iniciar** la cuenta regresiva.
+- **Pausar** el temporizador.
+- **Resetear** el contador.
+
+## 🛠️ Cómo usarlo
+1. Ingresa un tiempo en segundos.
+2. Presiona **"Iniciar"** para comenzar.
+3. Usa **"Pausar"** y **"Reset"** según necesites.
